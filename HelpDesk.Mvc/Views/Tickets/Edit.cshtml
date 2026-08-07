@@ -1,0 +1,3 @@
+@model Ticket
+@{ ViewData["Title"] = "Edit Ticket"; }
+<div class="mb-4"><div class="page-eyebrow">Ticket #@Model.Id</div><h1 class="page-title">Edit Ticket</h1><p class="page-subtitle mb-0">Update the request details, priority, or current status.</p></div><form class="card-clean form-card" asp-action="Edit"><input type="hidden" asp-for="Id"/><input type="hidden" asp-for="CreatedDate"/><partial name="_TicketForm" model="Model"/><div class="d-flex gap-2 pt-2"><button class="btn btn-primary btn-icon"><i class="bi bi-check-lg"></i>Save Changes</button><a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-light">Cancel</a></div></form>
